@@ -1,0 +1,144 @@
+[
+ {
+  "name": "baseline",
+  "malloc_conf": ""
+ },
+ {
+  "name": "baseline_dup",
+  "malloc_conf": "",
+  "note": "identical to baseline; measures noise"
+ },
+ {
+  "name": "narenas_12",
+  "malloc_conf": "narenas:12"
+ },
+ {
+  "name": "narenas_48",
+  "malloc_conf": "narenas:48"
+ },
+ {
+  "name": "narenas_96",
+  "malloc_conf": "narenas:96"
+ },
+ {
+  "name": "tcache_max_256k",
+  "malloc_conf": "tcache_max:262144"
+ },
+ {
+  "name": "tcache_max_1m",
+  "malloc_conf": "tcache_max:1048576"
+ },
+ {
+  "name": "tcache_max_8m",
+  "malloc_conf": "tcache_max:8388608"
+ },
+ {
+  "name": "tcache_off",
+  "malloc_conf": "tcache:false"
+ },
+ {
+  "name": "dirty_decay_0",
+  "malloc_conf": "dirty_decay_ms:0"
+ },
+ {
+  "name": "dirty_decay_never",
+  "malloc_conf": "dirty_decay_ms:-1"
+ },
+ {
+  "name": "dirty_decay_30s",
+  "malloc_conf": "dirty_decay_ms:30000"
+ },
+ {
+  "name": "muzzy_decay_5s",
+  "malloc_conf": "muzzy_decay_ms:5000"
+ },
+ {
+  "name": "oversize_8m",
+  "malloc_conf": "oversize_threshold:8388608"
+ },
+ {
+  "name": "oversize_off",
+  "malloc_conf": "oversize_threshold:0"
+ },
+ {
+  "name": "background_thread",
+  "malloc_conf": "background_thread:true"
+ },
+ {
+  "name": "cache_oblivious_off",
+  "malloc_conf": "cache_oblivious:false"
+ },
+ {
+  "name": "extent_fit_0",
+  "malloc_conf": "lg_extent_max_active_fit:0"
+ },
+ {
+  "name": "duck_flush_thresh_1g",
+  "settings": [
+   "SET allocator_flush_threshold='1GB'"
+  ]
+ },
+ {
+  "name": "duck_flush_thresh_16m",
+  "settings": [
+   "SET allocator_flush_threshold='16MB'"
+  ]
+ },
+ {
+  "name": "duck_alloc_bg_threads",
+  "settings": [
+   "SET allocator_background_threads=true"
+  ]
+ },
+ {
+  "name": "feat_default",
+  "binary": "duckdb/build/feat/duckdb",
+  "malloc_conf": "",
+  "note": "feature build (MADVISE_HUGE+SCHED_GETCPU), stock options: control"
+ },
+ {
+  "name": "feat_thp",
+  "binary": "duckdb/build/feat/duckdb",
+  "malloc_conf": "thp:always"
+ },
+ {
+  "name": "feat_thp_meta",
+  "binary": "duckdb/build/feat/duckdb",
+  "malloc_conf": "thp:always,metadata_thp:always"
+ },
+ {
+  "name": "feat_metadata_thp",
+  "binary": "duckdb/build/feat/duckdb",
+  "malloc_conf": "metadata_thp:always"
+ },
+ {
+  "name": "feat_hpa",
+  "binary": "duckdb/build/feat/duckdb",
+  "malloc_conf": "hpa:true"
+ },
+ {
+  "name": "feat_percpu",
+  "binary": "duckdb/build/feat/duckdb",
+  "malloc_conf": "percpu_arena:percpu"
+ },
+ {
+  "name": "feat_phycpu",
+  "binary": "duckdb/build/feat/duckdb",
+  "malloc_conf": "percpu_arena:phycpu"
+ },
+ {
+  "name": "newdel",
+  "binary": "duckdb/build/newdel/duckdb",
+  "malloc_conf": ""
+ },
+ {
+  "name": "feat_newdel_thp_meta",
+  "binary": "duckdb/build/feat_newdel/duckdb",
+  "malloc_conf": "thp:always,metadata_thp:always"
+ },
+ {
+  "name": "glibc_malloc",
+  "binary": "duckdb/build/nojemalloc/duckdb",
+  "malloc_conf": ""
+ }
+]

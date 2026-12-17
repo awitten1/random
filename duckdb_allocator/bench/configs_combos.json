@@ -1,0 +1,58 @@
+[
+ {
+  "name": "baseline",
+  "malloc_conf": ""
+ },
+ {
+  "name": "baseline_dup",
+  "malloc_conf": ""
+ },
+ {
+  "name": "dirty_decay_never",
+  "malloc_conf": "dirty_decay_ms:-1"
+ },
+ {
+  "name": "feat_newdel_thp_meta",
+  "binary": "duckdb/build/feat_newdel/duckdb",
+  "malloc_conf": "thp:always,metadata_thp:always"
+ },
+ {
+  "name": "newdel_decay_never",
+  "binary": "duckdb/build/newdel/duckdb",
+  "malloc_conf": "dirty_decay_ms:-1"
+ },
+ {
+  "name": "decay_never_tc256k",
+  "malloc_conf": "dirty_decay_ms:-1,tcache_max:262144"
+ },
+ {
+  "name": "feat_thp_meta_decay_never",
+  "binary": "duckdb/build/feat/duckdb",
+  "malloc_conf": "thp:always,metadata_thp:always,dirty_decay_ms:-1"
+ },
+ {
+  "name": "feat_newdel_thp_decay_never",
+  "binary": "duckdb/build/feat_newdel/duckdb",
+  "malloc_conf": "thp:always,metadata_thp:always,dirty_decay_ms:-1"
+ },
+ {
+  "name": "feat_newdel_thp_decay_30s",
+  "binary": "duckdb/build/feat_newdel/duckdb",
+  "malloc_conf": "thp:always,metadata_thp:always,dirty_decay_ms:30000"
+ },
+ {
+  "name": "feat_newdel_thp_never_tc256k",
+  "binary": "duckdb/build/feat_newdel/duckdb",
+  "malloc_conf": "thp:always,metadata_thp:always,dirty_decay_ms:-1,tcache_max:262144"
+ },
+ {
+  "name": "feat_newdel_thp_30s_tc256k",
+  "binary": "duckdb/build/feat_newdel/duckdb",
+  "malloc_conf": "thp:always,metadata_thp:always,dirty_decay_ms:30000,tcache_max:262144"
+ },
+ {
+  "name": "feat_newdel_thp_30s_tc256k_bg",
+  "binary": "duckdb/build/feat_newdel/duckdb",
+  "malloc_conf": "thp:always,metadata_thp:always,dirty_decay_ms:30000,tcache_max:262144,background_thread:true"
+ }
+]

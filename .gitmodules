@@ -4,3 +4,6 @@
 [submodule "hugepages/perfcxx"]
 	path = hugepages/perfcxx
 	url = git@github.com:awitten1/perfcxx.git
+[submodule "duckdb_allocator/duckdb"]
+	path = duckdb_allocator/duckdb
+	url = https://github.com/duckdb/duckdb.git
